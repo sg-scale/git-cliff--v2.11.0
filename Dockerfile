@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.4.3-labs
-FROM lukemathwalker/cargo-chef:0.1.73-rust-1.91.0-slim-bookworm@sha256:06c55fa0357c0497ebb1490bb97bf30b52c8121332b8a74e3c41440491b87443 AS chef
+FROM lukemathwalker/cargo-chef:0.1.78-rust-1.100.0-slim-bookworm@sha256:c784743d0bc1411f21b2f942974f8845c0d94955ed4e6c702a561eb4dfc6fdf4 AS chef
 WORKDIR app
 
 FROM chef AS planner
